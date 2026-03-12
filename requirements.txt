@@ -1,0 +1,24 @@
+# ============================================================
+# METHANE FORENSICS PROJECT — REQUIREMENTS
+# ============================================================
+
+# ── Core scientific computing ────────────────────────────────
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+pandas>=2.0.0
+
+# ── Machine Learning ─────────────────────────────────────────
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# ============================================================
+# INSTALLATION
+# ============================================================
+#
+#   pip install numpy scipy matplotlib pandas scikit-learn joblib
+#
+# Then run:
+#   python phase1_spectrum_generator.py    # ~2-5 min
+#   python phase2_ml_classifier.py         # ~3-5 min
+#   python phase3_real_data_validation.py  # ~10 sec

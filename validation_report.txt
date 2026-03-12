@@ -1,0 +1,65 @@
+=================================================================
+METHANE FORENSICS - VALIDATION REPORT (REAL JWST DATA)
+=================================================================
+
+PLANET: K2-18b
+----------------------------------------
+Predicted class:    Titan-like (Cryo)  (49.4%)
+Expected (science): Biotic (Earth-like) or Ambiguous
+Reason:             Confirmed CH4, possible CO2, temperate sub-Neptune (~250K)
+Methane Context Score (MCS): 0.566
+
+Class Probabilities:
+  [0] Volcanic/Abiotic      : ## 8.3%
+  [1] Biotic (Earth-like)   : # 6.4%
+  [2] Titan-like (Cryo)     : ############## 49.4%
+  [3] Unclassified/Cloudy   : ########## 35.8%
+
+Interpretation:
+  -> Ambiguous result. Insufficient spectral evidence
+     to confidently assign a methane source.
+  -> Additional mid-IR observations recommended.
+
+=================================================================
+
+PLANET: WASP-39b
+----------------------------------------
+Predicted class:    Titan-like (Cryo)  (51.2%)
+Expected (science): Volcanic/Abiotic
+Reason:             Hot Jupiter (~1100K), confirmed SO2 (photochemical), CO2, H2O
+Methane Context Score (MCS): 0.010
+
+Class Probabilities:
+  [0] Volcanic/Abiotic      : # 5.3%
+  [1] Biotic (Earth-like)   : # 5.3%
+  [2] Titan-like (Cryo)     : ############### 51.2%
+  [3] Unclassified/Cloudy   : ########### 38.2%
+
+Interpretation:
+  -> Low biotic probability. Chemical context consistent
+     with volcanic/abiotic methane production.
+  -> MCS < 0.3: volcanic markers present.
+
+=================================================================
+
+PLANET: Earth-like
+(positive control)
+----------------------------------------
+Predicted class:    Titan-like (Cryo)  (54.7%)
+Expected (science): Biotic (Earth-like)
+Reason:             Modern Earth transmission spectrum (VPL Proxima Cen b model)
+Methane Context Score (MCS): 0.985
+
+Class Probabilities:
+  [0] Volcanic/Abiotic      : # 6.2%
+  [1] Biotic (Earth-like)   :  2.8%
+  [2] Titan-like (Cryo)     : ################ 54.7%
+  [3] Unclassified/Cloudy   : ########## 36.3%
+
+Interpretation:
+  -> Ambiguous result. Insufficient spectral evidence
+     to confidently assign a methane source.
+  -> Additional mid-IR observations recommended.
+
+=================================================================
+
